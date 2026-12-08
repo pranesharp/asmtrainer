@@ -23,7 +23,7 @@ Alternatively from the CLI: `npx wrangler pages deploy . --project-name=assembly
 
 ## After deploying
 
-All 
+All features present as is, so just use them - on how you can navigate in the webpage I guess.
 
 ## License
 
